@@ -1,4 +1,4 @@
-### Valamon est un jeu de cartes se basant sur le placement de celles-ci sur un plateau de jeu. Des placements stratégiques doivent être effectués pour protéger ses pv de toutes attaques adversaires afin de gagner la partie. Le premier joueur dont ses pv sont égaux à 0 perd la partie
+**Valamon est un jeu de cartes se basant sur le placement de celles-ci sur un plateau de jeu. Des placements stratégiques doivent être effectués pour protéger ses pv de toutes attaques adversaires afin de gagner la partie. Le premier joueur dont ses pv sont égaux à 0 perd la partie**
 ## Déroulement de la partie :
 * Chaque joueur a des pv initialisés à 30.
 * Chaque joueur reçoit sept cartes au hasard. La partie commence donc.
