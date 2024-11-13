@@ -2,14 +2,15 @@
 ## Déroulement de la partie :
 * Chaque joueur a des pv initialisés à 30.
 * Chaque joueur reçoit sept cartes au hasard. La partie commence donc.
-* (Chaque joueur place des cartes sur son propre plateau grâce à un système de points de placements.) Le premier joueur, tiré aléatoirement, commence.
+* Le joueur place des cartes sur son propre plateau.
+* Le premier joueur, tiré aléatoirement, commence.
 * Le premier joueur décide donc l’attaque d’un de ses Valamon et ce dernier exécute.
-* Le second joueur peut donc faire de même et ainsi de suite.
+* Il a droit à 4 attaques avant que le Bot réplique.
+* Le bot réplique systématiquement 4 attaques.
 * Lorsque l’un des Valamon perd tous ses pv, il disparait du plateau et de la main de son joueur.
 * Lorsqu’aucun Valamon n’est placé sur une colonne du plateau, l’adversaire à un accès direct pour attaquer les pv du joueur, seulement si un de ses Valamon est placé en face de la colonne vide du joueur d’en face. Si c’est le cas et que l’adversaire attaque, ce sont les pv du joueur qui seront touchés. 
-La partie se termine lorsque l’un des joueurs perd tous ses pv, même si il lui reste des cartes en main et sur le plateau.
 ## Fin du jeu :
-La partie se termine lorsque l’un des joueurs perd tous ses pv, même si il lui reste des cartes en main et sur le plateau.s
+La partie se termine lorsque l’un des joueurs perd tous ses pv, même si il lui reste des cartes en main et sur le plateau.
 ## Vocabulaire :
-* Pv : points de vie.
-* (Système de points : chaque joueur possède des points de placement. Ces derniers permettent au joueur de placer ses cartes qui coûtent plus ou moins de ces points. Lorsque le joueur ne possède plus ou pas assez de points de placement,  il ne peut donc pas placer ses cartes sur le plateau et passe son tour. Chaque joueur peut gagner des points de placement en)
+* PV : points de vie.
+* Valamon : Nom donné aux personnages / animaux fictifs du jeu qui attaquent et se protègent.
