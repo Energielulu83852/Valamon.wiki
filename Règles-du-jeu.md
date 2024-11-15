@@ -14,3 +14,5 @@ La partie se termine lorsque l’un des joueurs perd tous ses pv, même si il lu
 ## Vocabulaire :
 * PV : points de vie.
 * Valamon : Nom donné aux personnages / animaux fictifs du jeu qui attaquent et se protègent.
+## ⚠️ Informations complémentaires:
+* N'oubliez pas de couvrir vos arrières! En effet, lorsqu'aucun Valamon n'est sur une colonne (celle-ci est vide), l'adversaire peut vous attaquer directement et vous affliger des dégâts directement.
